@@ -23,7 +23,7 @@ try {
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>SportsCarStore – Classic & Sports Cars</title>
+    <title>PRFCARSGARAGE – Classic & Sports Cars</title>
     <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:ital,wght@0,400;0,600;0,700;1,400&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet"/>
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -458,18 +458,18 @@ try {
     </div>
     <div class="tb-group">
         <a href="tel:3103309909"><span>📞</span> 09636923537</a>
-        <a href="#email"><span>✉</span> icasportcar@gmail.com</a>
+        <a href="#email"><span>✉</span> prfcarsgarage@gmail.com</a>
     </div>
 </div>
 
 <!-- NAV -->
 <nav>
-    <a class="logo" href="index.php"><span>FPR</span>CarS<span>Garage</span></a>
+    <a class="logo" href="index.php"><span>PRF</span>CarS<span>Garage</span></a>
     <div class="nav-links">
        
         
         
-        <a href="logout.php" class="nav-cta">Log Out</a>
+        <a href="logout.php" class="nav-cta"></a>
     </div>
 </nav>
 
@@ -477,7 +477,7 @@ try {
 <section class="hero">
     <div class="hero-bg"></div>
     <div class="hero-content">
-        <div class="hero-tag">Inabanga Bohol • Since 2026</div>
+        <div class="hero-tag">PRFCARSGARAGE • Since 2026</div>
         <h1>The Finest<br><em>Classic &</em><br>Sports Cars</h1>
         <p>Hand-selected inventory of the world's most desirable automobiles. Every car verified, every detail inspected.</p>
         <div class="hero-btns">
