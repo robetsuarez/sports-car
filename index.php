@@ -469,7 +469,7 @@ try {
        
         
         
-        <a href="logout.php" class="nav-cta"></a>
+        
     </div>
 </nav>
 
